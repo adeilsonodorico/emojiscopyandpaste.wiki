@@ -413,7 +413,6 @@
 ⛪
 🕌
 🕍
-<div id="minhaDiv"   style="display:none
 ⛩️
 🕋
 ⛲
